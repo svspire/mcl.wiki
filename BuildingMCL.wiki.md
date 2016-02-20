@@ -22,7 +22,7 @@ To build a new version of MCL:
 After [installing Mercurial](http://code.google.com/p/mcl/wiki/MercurialSetup), download a clone of the repository using the Terminal (or your Mercurial GUI of choice):
 
 ```
-$ hg clone https://mcl.googlecode.com/hg/ mcl 
+$ git clone https://github.com/svspire/mcl.git mcl
 ```
 
 Next, execute the post-checkout in the repository clone:
