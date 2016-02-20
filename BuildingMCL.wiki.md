@@ -2,7 +2,7 @@ How to build the MCL application from the repository.
 
 # Introduction
 
-The [rmcl-notes](https://github.com/svspire/mcl/blob/master/rmcl-notes.pdf) document in the repository provides detailed information about how to compile and build the MCL application from the sources.
+The [rmcl-notes](https://github.com/svspire/mcl/raw/master/rmcl-notes.pdf) document in the repository provides detailed information about how to compile and build the MCL application from the sources.
 
 _Xcode and Apple's Developer tools are NOT required to build MCL._
 
